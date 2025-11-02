@@ -1,7 +1,7 @@
-- 👋 Hi, I’m @Andrew-Sena
-- 👀 I’m interested in making video games.
-- 🌱 I’m currently learning to better myself through practice.
-- 💞️ I’m looking to collaborate on nothing for now. Want to improve my confidence first.
+- 👋 Hi, I am @Andrew-Sena
+- 👀 I am interested in making video games.
+- 🌱 I am currently learning to better myself through practice.
+- 💞️ I am not looking to collaborate on anything for now. 
 
 
 <!---
